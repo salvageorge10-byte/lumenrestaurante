@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMEN — Cocina de autor</title>
+<meta name="description" content="LUMEN — Restaurante contemporáneo de autor en Palermo Soho, Buenos Aires. Cocina de fuego vivo, técnica francesa e ingredientes de temporada.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap">
+
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1744561249162-c597c1670032?auto=format&fit=crop&w=2000&q=70" fetchpriority="high">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important;}</style></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%230E0C0A'/%3E%3Ctext x='50' y='66' font-size='58' text-anchor='middle' fill='%23C9962E' font-family='serif'%3EL%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- grain overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- custom cursor glow -->
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">LUMEN</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#historia"><span class="nav-num">01</span>Historia</a>
+      <a href="#experiencia"><span class="nav-num">02</span>Experiencia</a>
+      <a href="#menu"><span class="nav-num">03</span>Menú</a>
+      <a href="#chef"><span class="nav-num">04</span>El Chef</a>
+      <a href="#eventos"><span class="nav-num">05</span>Eventos</a>
+      <a href="#galeria"><span class="nav-num">06</span>Galería</a>
+      <a href="#ubicacion"><span class="nav-num">07</span>Visitanos</a>
+    </nav>
+    <a href="#reservas" class="btn btn-ghost nav-cta">Reservar</a>
+    <button class="nav-burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <nav>
+    <a href="#historia">Historia</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#bodega">La Bodega</a>
+    <a href="#menu">Menú</a>
+    <a href="#chef">El Chef</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#galeria">Galería</a>
+    <a href="#restaurante">El Restaurante</a>
+    <a href="#prensa">Prensa</a>
+    <a href="#ubicacion">Visitanos</a>
+  </nav>
+  <a href="#reservas" class="btn btn-solid">Reservar mesa</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-media">
+    <img fetchpriority="high" decoding="async" src="https://images.unsplash.com/photo-1744561249162-c597c1670032?auto=format&fit=crop&w=2000&q=70"
+         alt="Sala principal de LUMEN, comensales cenando bajo luz cálida"
+         onerror="this.parentElement.classList.add('img-fallback')" />
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow reveal">Palermo Soho — Buenos Aires</p>
+    <h1 class="hero-title">
+      <span class="reveal" style="--d:0">LUMEN</span>
+    </h1>
+    <p class="hero-tag reveal" style="--d:1">Donde el fuego se vuelve luz<br>y la mesa, un ritual.</p>
+    <div class="hero-actions reveal" style="--d:2">
+      <a href="#reservas" class="btn btn-solid">Reservar una mesa</a>
+      <a href="#historia" class="btn btn-text">Descubrí LUMEN <span class="arrow">↓</span></a>
+    </div>
+  </div>
+  <div class="hero-scroll-cue" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ============ VER MENU (CTA) ============ -->
+<section class="menu-cta" id="menuCta">
+  <div class="menu-cta-media reveal img-reveal">
+    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1475085807956-5e76cdaf6639?auto=format&fit=crop&w=2000&q=65" alt="Carta de LUMEN dispuesta sobre la mesa" onerror="this.parentElement.classList.add('img-fallback')">
+    <div class="menu-cta-scrim"></div>
+  </div>
+  <div class="menu-cta-content reveal">
+    <p class="menu-cta-eyebrow">La Carta</p>
+    <h2 class="editorial-h">Nuestro menú<br><em>de temporada.</em></h2>
+    <p class="menu-cta-text">Entradas, principales, postres y bebidas — con fotos de cada plato, para que sepas exactamente qué vas a pedir.</p>
+    <a href="#menu" class="btn btn-solid">Ver menú <span class="arrow">↓</span></a>
+  </div>
+</section>
+
+<!-- ============ HISTORIA ============ -->
+<section class="historia" id="historia">
+  <div class="section-label reveal"><span class="idx">01</span> Nuestra historia</div>
+  <div class="historia-grid">
+    <div class="historia-text reveal">
+      <h2 class="editorial-h">Una antigua<br>casa de acopio,<br><em>encendida de nuevo.</em></h2>
+      <p class="drop-cap">LUMEN nació en 2016, cuando el chef Elián Duarte y la sommelier Renata Coll encontraron un depósito de acopio de granos de 1911, abandonado entre los adoquines de Palermo Soho. Los techos de chapa francesa, las vigas de quebracho y los muros de ladrillo visto seguían intactos bajo capas de polvo y tiempo.</p>
+      <p>No quisieron disimular esa historia: la restauraron con la misma paciencia con la que hoy tratan cada ingrediente. Conservaron las vigas originales, recuperaron el piso de mosaico calcáreo y abrieron un lucernario en el techo que hoy baña la sala central de luz natural durante el día — y de la que, al caer la noche, toma su nombre el restaurante.</p>
+      <p>Diez años después, LUMEN es una de las mesas más buscadas de Buenos Aires: un espacio donde la arquitectura industrial dialoga con la cocina de fuego vivo, y donde cada detalle — desde la vajilla hecha a mano hasta la última vela — responde a una misma idea de calidez deliberada.</p>
+      <blockquote class="pull-quote">"No cocinamos para impresionar. Cocinamos para que la mesa se sienta como el momento más cálido del día."<span>— Elián Duarte, Chef & Fundador</span></blockquote>
+    </div>
+    <div class="historia-media">
+      <div class="reveal img-reveal">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1727816563570-f94ae1bbd0ad?auto=format&fit=crop&w=1400&q=65"
+             alt="Sala de LUMEN con mesas dispuestas bajo luz ambiente cálida"
+             onerror="this.parentElement.classList.add('img-fallback')" />
+      </div>
+      <span class="media-caption">Sala principal — antiguo depósito de acopio, 1911</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCIA GASTRONÓMICA ============ -->
+<section class="experiencia" id="experiencia">
+  <div class="experiencia-media reveal">
+    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1750943082640-66f9fd0a4608?auto=format&fit=crop&w=1600&q=65"
+         alt="Chef emplatando un plato de autor con precisión"
+         onerror="this.parentElement.classList.add('img-fallback')" />
+    <div class="experiencia-inset">
+      <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1782839664310-2de2e6b3d12c?auto=format&fit=crop&w=700&q=65"
+           alt="Pan de masa madre horneado en casa"
+           onerror="this.parentElement.classList.add('img-fallback')" />
+      <span>Pan de masa madre, horneado cada mañana</span>
+    </div>
+  </div>
+  <div class="experiencia-content">
+    <div class="section-label reveal"><span class="idx">02</span> Experiencia gastronómica</div>
+    <h2 class="editorial-h reveal">Fuego vivo,<br>técnica francesa,<br><em>ingrediente de temporada.</em></h2>
+    <p class="reveal">En LUMEN la cocina empieza en la parrilla de leña dura de quebracho, montada frente al salón. No hay gas ni inducción: cada plato pasa por brasas, cenizas o humo antes de llegar a la mesa. Sobre esa base de fuego, aplicamos técnica clásica francesa — reducciones lentas, mantequillas montadas, cocciones de precisión — para lograr algo que no es ni puramente criollo ni puramente europeo.</p>
+    <div class="pillars reveal">
+      <div class="pillar">
+        <span class="pillar-num">01</span>
+        <div>
+          <h3>Productores directos</h3>
+          <p>Trabajamos con catorce productores de la Pampa Húmeda, el Valle de Uco y la costa patagónica, sin intermediarios. La carta cambia con sus cosechas, no al revés.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">02</span>
+        <div>
+          <h3>Cero desperdicio</h3>
+          <p>Cada corte, cada raíz, cada cáscara se aprovecha en algún punto del menú — desde los fondos de cocción hasta los fermentos que preparamos in situ.</p>
+        </div>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">03</span>
+        <div>
+          <h3>Bodega viva</h3>
+          <p>Más de 180 etiquetas, con foco en productores naturales y de bajo intervencionismo de Argentina, Chile y Francia.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LA BODEGA ============ -->
+<section class="bodega" id="bodega">
+  <div class="bodega-content reveal">
+    <div class="section-label"><span class="idx">—</span> La Bodega</div>
+    <h2 class="editorial-h">180 etiquetas,<br>tres continentes,<br><em>una sola filosofía.</em></h2>
+    <p>Bajo la sala principal, en la antigua cámara de granos, guardamos una bodega de bajo intervencionismo curada por nuestra sommelier Renata Coll: productores chicos de Mendoza, Río Negro y Salta conviven con etiquetas naturales de Francia y Chile. Nada de vinos masivos — cada botella tiene nombre y cara detrás.</p>
+    <div class="bodega-stats">
+      <div><strong>180</strong><span>etiquetas en carta</span></div>
+      <div><strong>14</strong><span>países de origen</span></div>
+      <div><strong>3</strong><span>sommeliers en sala</span></div>
+    </div>
+    <a href="#reservas" class="btn btn-text">Pedir maridaje con el sommelier <span class="arrow">↗</span></a>
+  </div>
+  <div class="bodega-media">
+    <div class="bodega-media-main reveal img-reveal">
+      <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1683146901135-bddef6da9c26?auto=format&fit=crop&w=1200&q=65" alt="Bodega de vinos con botellas guardadas en la cava de LUMEN" onerror="this.parentElement.classList.add('img-fallback')">
+    </div>
+    <div class="bodega-media-sub reveal img-reveal">
+      <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1578911373434-0cb395d2cbfb?auto=format&fit=crop&w=800&q=65" alt="Botellas de vino en estantería" onerror="this.parentElement.classList.add('img-fallback')">
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu-section" id="menu">
+  <div class="section-label reveal center"><span class="idx">03</span> La Carta</div>
+  <h2 class="editorial-h center reveal">Un menú para<br>quedarse toda la noche</h2>
+  <p class="menu-intro reveal">Más de cien platos entre fuego, pasta fresca, mar y huerta propia. Dejate guiar por el menú degustación, probá los especiales de la semana, o recorré la carta completa por categorías, de las entradas al café.</p>
+
+  <!-- Featured: Menú Degustación -->
+  <div class="menu-feature reveal">
+    <div class="menu-feature-media reveal img-reveal">
+      <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1750943082452-c714763f73b2?auto=format&fit=crop&w=1200&q=65" alt="Chef presentando un plato del menú degustación" onerror="this.parentElement.classList.add('img-fallback')">
+    </div>
+    <div class="menu-feature-content">
+      <span class="menu-feature-tag">Menú Degustación</span>
+      <h3>Nueve pasos, guiados por el chef</h3>
+      <p>Disponible de jueves a sábado en la Mesa del Chef, frente a la parrilla. Mismo menú para toda la mesa.</p>
+      <div class="tasting-price"><span>$62.000</span></div>
+      <ol class="tasting-menu">
+        <li class="reveal"><span class="tasting-num">01</span><span class="tasting-name">Bienvenida, pan de masa madre y manteca ahumada</span></li>
+        <li class="reveal"><span class="tasting-num">02</span><span class="tasting-name">Ostra patagónica, mignonette de manzana</span></li>
+        <li class="reveal"><span class="tasting-num">03</span><span class="tasting-name">Vieiras a la brasa, coliflor ahumado</span></li>
+        <li class="reveal"><span class="tasting-num">04</span><span class="tasting-name">Ceviche de mero, leche de tigre de ají amarillo</span></li>
+        <li class="reveal"><span class="tasting-num">05</span><span class="tasting-name">Sorbete de cítricos y romero</span></li>
+        <li class="reveal"><span class="tasting-num">06</span><span class="tasting-name">Bife de chorizo al rescoldo, jugo de asado reducido</span></li>
+        <li class="reveal"><span class="tasting-num">07</span><span class="tasting-name">Prequeso: quesos regionales, membrillo casero</span></li>
+        <li class="reveal"><span class="tasting-num">08</span><span class="tasting-name">Chocolate 70%, helado de aceite de oliva</span></li>
+        <li class="reveal"><span class="tasting-num">09</span><span class="tasting-name">Petit fours de despedida</span></li>
+      </ol>
+      <a href="#reservas" class="btn btn-text">Reservar la Mesa del Chef <span class="arrow">↗</span></a>
+    </div>
+  </div>
+
+  <!-- Featured: Especiales de temporada -->
+  <div class="menu-special reveal">
+    <div class="menu-special-head">
+      <span class="menu-feature-tag">Especiales de temporada</span>
+      <h3>Lo que trae el mercado esta semana</h3>
+      <p>Platos de disponibilidad limitada, atados a lo que encontramos en la huerta propia y en el mercado esta semana. Cambian sin aviso.</p>
+    </div>
+    <div class="menu-items-grid">
+      <div class="menu-item reveal">
+        <div class="menu-item-head"><h3>Trucha patagónica ahumada en casa</h3><span class="leader"></span><span class="price">$19.800</span></div>
+        <p>Especial de invierno, disponible por tiempo limitado. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+      </div>
+      <div class="menu-item reveal">
+        <div class="menu-item-head"><h3>Alcauciles a la brasa con alioli</h3><span class="leader"></span><span class="price">$12.400</span></div>
+        <p>Especial de primavera, mientras dure la cosecha. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+      </div>
+      <div class="menu-item reveal">
+        <div class="menu-item-head"><h3>Higos asados con jamón crudo y burrata</h3><span class="leader"></span><span class="price">$13.600</span></div>
+        <p>Especial de verano, según disponibilidad del mercado.</p>
+      </div>
+      <div class="menu-item reveal">
+        <div class="menu-item-head"><h3>Osobuco de cordero braseado ocho horas</h3><span class="leader"></span><span class="price">$28.400</span></div>
+        <p>Especial de invierno, cocción lenta a las brasas. <span class="menu-badge badge-chef">Sugerido por el chef</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="carte-heading reveal">
+    <h3>La carta completa</h3>
+    <p>Dieciséis categorías, de las entradas al café. Todos los platos están pensados para compartir el centro de la mesa.</p>
+  </div>
+
+  <div class="carte-layout">
+    <nav class="carte-nav reveal" aria-label="Categorías del menú">
+      <a href="#cat-entradas" class="carte-nav-link active">Entradas</a>
+      <a href="#cat-panes" class="carte-nav-link">Panes y aperitivos</a>
+      <a href="#cat-ensaladas" class="carte-nav-link">Ensaladas</a>
+      <a href="#cat-pastas" class="carte-nav-link">Pastas caseras</a>
+      <a href="#cat-carnes" class="carte-nav-link">Carnes</a>
+      <a href="#cat-pescados" class="carte-nav-link">Pescados y mariscos</a>
+      <a href="#cat-vegetarianos" class="carte-nav-link">Platos vegetarianos</a>
+      <a href="#cat-especialidades" class="carte-nav-link">Especialidades de la casa</a>
+      <a href="#cat-guarniciones" class="carte-nav-link">Guarniciones</a>
+      <a href="#cat-pizzas" class="carte-nav-link">Pizzas a la leña</a>
+      <a href="#cat-postres" class="carte-nav-link">Postres</a>
+      <a href="#cat-cafeteria" class="carte-nav-link">Cafetería</a>
+      <a href="#cat-sinalcohol" class="carte-nav-link">Bebidas sin alcohol</a>
+      <a href="#cat-cocteles" class="carte-nav-link">Cócteles y mocktails</a>
+      <a href="#cat-vinos" class="carte-nav-link">Vinos</a>
+    </nav>
+
+    <div class="carte-content">
+
+      <div class="carte-category active" id="cat-entradas">
+        <h3 class="carte-category-title">Entradas</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Vieiras a la brasa</h3><span class="leader"></span><span class="price">$14.800</span></div>
+            <p>Vieiras selladas al fuego vivo, puré de coliflor ahumado, manteca de limón amargo. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Tartar de wagyu</h3><span class="leader"></span><span class="price">$16.200</span></div>
+            <p>Wagyu argentino cortado a cuchillo, yema curada, alcaparras fritas, pan de papa tostado.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Ceviche de mero</h3><span class="leader"></span><span class="price">$13.900</span></div>
+            <p>Leche de tigre de ají amarillo, batata asada, choclo tostado. <span class="menu-badge badge-tacc">Sin TACC</span> <span class="menu-badge badge-chef">Sugerido por el chef</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Ostras patagónicas</h3><span class="leader"></span><span class="price">$13.400</span></div>
+            <p>Media docena, mignonette de vinagre de manzana y limón. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Croquetas de rabo de vaca</h3><span class="leader"></span><span class="price">$10.800</span></div>
+            <p>Alioli ahumado, polvo de aceitunas negras.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Burrata de estación</h3><span class="leader"></span><span class="price">$12.500</span></div>
+            <p>Burrata cremosa, tomates asados lentamente, aceite de albahaca, reducción de vinagre añejo. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Carpaccio de remolacha</h3><span class="leader"></span><span class="price">$11.900</span></div>
+            <p>Remolachas de tres colores, queso de cabra ahumado, nueces garrapiñadas, vinagreta de naranja. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Tabla de quesos regionales</h3><span class="leader"></span><span class="price">$15.600</span></div>
+            <p>Selección de productores de Tandil y Colonia, membrillo casero, nueces tostadas, pan de campo. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-panes">
+        <h3 class="carte-category-title">Panes y aperitivos</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Pan de masa madre y manteca ahumada</h3><span class="leader"></span><span class="price">$4.200</span></div>
+            <p>Fermentación de 48 horas, manteca cultivada con sal de Maldon. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Focaccia de romero y aceitunas</h3><span class="leader"></span><span class="price">$4.800</span></div>
+            <p>Horneada en el fuego de leña, aceite de oliva Arauco. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Tabla de fiambres y encurtidos</h3><span class="leader"></span><span class="price">$13.800</span></div>
+            <p>Jamón crudo, bondiola curada, pickles de estación, mostaza casera.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Hummus ahumado con pan árabe</h3><span class="leader"></span><span class="price">$7.400</span></div>
+            <p>Garbanzos ahumados sobre brasa, tahini, pan árabe tostado. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Bruschettas de tomate y albahaca</h3><span class="leader"></span><span class="price">$6.900</span></div>
+            <p>Pan tostado a la parrilla, tomate confitado, burrata. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-ensaladas">
+        <h3 class="carte-category-title">Ensaladas</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Ensalada César con pollo grillado</h3><span class="leader"></span><span class="price">$13.200</span></div>
+            <p>Hojas crocantes, pollo grillado, parmesano, aderezo casero.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Rúcula, peras asadas y nueces</h3><span class="leader"></span><span class="price">$10.900</span></div>
+            <p>Rúcula fresca, peras asadas, nueces garrapiñadas, queso azul. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Caprese de estación</h3><span class="leader"></span><span class="price">$10.200</span></div>
+            <p>Tomates de estación, burrata, albahaca, reducción de balsámico. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Quinoa y vegetales asados</h3><span class="leader"></span><span class="price">$11.400</span></div>
+            <p>Quinoa tricolor, vegetales de estación, vinagreta de limón. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Tibia de calabaza y espinaca</h3><span class="leader"></span><span class="price">$10.600</span></div>
+            <p>Calabaza asada, espinaca fresca, queso de cabra, semillas tostadas. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Mediterránea de pulpo</h3><span class="leader"></span><span class="price">$15.400</span></div>
+            <p>Pulpo a la parrilla, papines, aceitunas, pimientos asados. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-pastas">
+        <h3 class="carte-category-title">Pastas caseras</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Sorrentinos de ricota ahumada</h3><span class="leader"></span><span class="price">$18.200</span></div>
+            <p>Pasta fresca rellena hecha a mano, manteca de salvia, avellanas tostadas. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Ñoquis de papa caseros</h3><span class="leader"></span><span class="price">$16.800</span></div>
+            <p>Salsa de tomate asado y albahaca fresca. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Tagliatelle al ragú de cordero</h3><span class="leader"></span><span class="price">$19.800</span></div>
+            <p>Pasta fresca, ragú de cordero de cocción lenta, parmesano 24 meses.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Ravioles de osobuco</h3><span class="leader"></span><span class="price">$20.400</span></div>
+            <p>Relleno de osobuco braseado, manteca de salvia, gremolata.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Spaghetti alle vongole</h3><span class="leader"></span><span class="price">$18.900</span></div>
+            <p>Almejas frescas, ajo, vino blanco, perejil.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Lasagna de vegetales de estación</h3><span class="leader"></span><span class="price">$17.600</span></div>
+            <p>Capas de pasta fresca, vegetales grillados, salsa bechamel. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Canelones de verdura y ricota</h3><span class="leader"></span><span class="price">$17.200</span></div>
+            <p>Espinaca, ricota, salsa de tomate asado. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Malfatti de espinaca</h3><span class="leader"></span><span class="price">$17.900</span></div>
+            <p>Pasta suelta, manteca dorada, nuez moscada, parmesano. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-carnes">
+        <h3 class="carte-category-title">Carnes</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Bife de chorizo al rescoldo</h3><span class="leader"></span><span class="price">$28.500</span></div>
+            <p>400g madurado 21 días, cocido bajo cenizas, jugo de asado reducido. <span class="menu-badge badge-chef">Sugerido por el chef</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Ojo de bife madurado 30 días</h3><span class="leader"></span><span class="price">$29.800</span></div>
+            <p>Maduración en cámara seca, sal en escamas, jugo de asado. <span class="menu-badge badge-chef">Sugerido por el chef</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Asado de tira 24 horas</h3><span class="leader"></span><span class="price">$27.200</span></div>
+            <p>Cocción lenta a baja temperatura, chimichurri de hierbas de estación.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Vacío a la brasa</h3><span class="leader"></span><span class="price">$25.900</span></div>
+            <p>Doce horas de reposo, chimichurri de estación. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Entraña angus a la parrilla</h3><span class="leader"></span><span class="price">$24.900</span></div>
+            <p>Manteca de miso, ensalada de tomates ahumados. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Cordero a las brasas</h3><span class="leader"></span><span class="price">$26.800</span></div>
+            <p>Paleta de cordero, cocción lenta de 12 horas, puré de batata ahumada.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Matambre a la pizza</h3><span class="leader"></span><span class="price">$22.400</span></div>
+            <p>Relleno de jamón y queso, salsa de tomate, orégano.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Pollo de campo a las brasas</h3><span class="leader"></span><span class="price">$19.600</span></div>
+            <p>Pollo criado a campo, cocción lenta, limón asado. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Costillas de cerdo glaseadas</h3><span class="leader"></span><span class="price">$23.200</span></div>
+            <p>Glaseado de miel y mostaza, cocción lenta ahumada.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-pescados">
+        <h3 class="carte-category-title">Pescados y mariscos</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Mero a la parrilla</h3><span class="leader"></span><span class="price">$24.700</span></div>
+            <p>Mero patagónico, espuma de apio, vegetales de raíz glaseados. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Salmón rosado a la parrilla</h3><span class="leader"></span><span class="price">$23.400</span></div>
+            <p>Puré de arvejas, beurre blanc de limón. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Camarones al ajillo</h3><span class="leader"></span><span class="price">$18.600</span></div>
+            <p>Camarones patagónicos, ajo, chile, pan de campo tostado.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Pulpo a la brasa</h3><span class="leader"></span><span class="price">$21.800</span></div>
+            <p>Puré de papas ahumado, pimentón de la vera. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Atún sellado con sésamo</h3><span class="leader"></span><span class="price">$20.900</span></div>
+            <p>Costra de sésamo negro, salsa de soja y jengibre, vegetales encurtidos.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Lenguado a la meunière</h3><span class="leader"></span><span class="price">$22.600</span></div>
+            <p>Manteca noisette, alcaparras, limón.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Paella de mariscos (para dos)</h3><span class="leader"></span><span class="price">$42.000</span></div>
+            <p>Arroz bomba, mejillones, camarones, calamar, azafrán.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Mejillones a la provenzal</h3><span class="leader"></span><span class="price">$16.400</span></div>
+            <p>Vino blanco, ajo, perejil, manteca. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-vegetarianos">
+        <h3 class="carte-category-title">Platos vegetarianos</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Milanesa de berenjena ahumada</h3><span class="leader"></span><span class="price">$17.600</span></div>
+            <p>Puré de coliflor, rúcula agria, parmesano 24 meses. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Risotto de hongos y trufa</h3><span class="leader"></span><span class="price">$19.400</span></div>
+            <p>Arroz carnaroli, hongos de estación, mantequilla de trufa negra. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Curry de garbanzos y vegetales</h3><span class="leader"></span><span class="price">$15.800</span></div>
+            <p>Leche de coco, especias de estación, arroz basmati. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Tarta de vegetales de huerta propia</h3><span class="leader"></span><span class="price">$14.600</span></div>
+            <p>Masa integral, vegetales de estación, queso de cabra. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Buddha bowl LUMEN</h3><span class="leader"></span><span class="price">$16.200</span></div>
+            <p>Quinoa, vegetales asados, hummus, semillas, tahini. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-especialidades">
+        <h3 class="carte-category-title">Especialidades de la casa</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Bife de chorizo LUMEN</h3><span class="leader"></span><span class="price">$31.500</span></div>
+            <p>Costra de hierbas, papas confitadas al romero. <span class="menu-badge badge-chef">Sugerido por el chef</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Cordero al asador (para dos)</h3><span class="leader"></span><span class="price">$34.800</span></div>
+            <p>Ocho horas al asador, cordero patagónico entero. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Parrillada LUMEN (para dos)</h3><span class="leader"></span><span class="price">$52.000</span></div>
+            <p>Selección de cortes de autor, achuras y guarniciones.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Mero al fuego de sarmientos</h3><span class="leader"></span><span class="price">$27.400</span></div>
+            <p>Cocción sobre sarmientos de vid, manteca de hierbas. <span class="menu-badge badge-chef">Sugerido por el chef</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Risotto de mariscos y azafrán</h3><span class="leader"></span><span class="price">$24.600</span></div>
+            <p>Arroz carnaroli, mariscos de estación, azafrán español.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Costillar de cerdo a la cerveza negra</h3><span class="leader"></span><span class="price">$25.900</span></div>
+            <p>Doce horas de cocción, glaseado de cerveza negra artesanal.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-guarniciones">
+        <h3 class="carte-category-title">Guarniciones</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Papas rústicas al romero</h3><span class="leader"></span><span class="price">$6.200</span></div>
+            <p>Cocidas en grasa de asado, romero fresco. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Puré de papas a la manteca</h3><span class="leader"></span><span class="price">$5.800</span></div>
+            <p>Manteca de campo, nuez moscada. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Ensalada verde de estación</h3><span class="leader"></span><span class="price">$5.400</span></div>
+            <p>Hojas del día, vinagreta de mostaza. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Verduras grilladas de estación</h3><span class="leader"></span><span class="price">$6.600</span></div>
+            <p>Selección según mercado, aceite de oliva. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Arroz basmati con hierbas</h3><span class="leader"></span><span class="price">$5.200</span></div>
+            <p>Hierbas frescas de la huerta propia. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Batatas asadas con miel y tomillo</h3><span class="leader"></span><span class="price">$5.600</span></div>
+            <p>Miel de trigo sarraceno, tomillo fresco. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Choclo asado con manteca de hierbas</h3><span class="leader"></span><span class="price">$5.000</span></div>
+            <p>Choclo de estación, manteca de hierbas frescas. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Espárragos grillados con parmesano</h3><span class="leader"></span><span class="price">$6.400</span></div>
+            <p>Espárragos de estación, parmesano 24 meses. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-pizzas">
+        <h3 class="carte-category-title">Pizzas a la leña</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Margarita de búfala</h3><span class="leader"></span><span class="price">$14.800</span></div>
+            <p>Salsa de tomate, mozzarella de búfala, albahaca fresca. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Prosciutto y rúcula</h3><span class="leader"></span><span class="price">$16.900</span></div>
+            <p>Jamón crudo, rúcula fresca, parmesano, aceite de oliva.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Cuatro quesos con miel</h3><span class="leader"></span><span class="price">$16.200</span></div>
+            <p>Mozzarella, gorgonzola, provolone, parmesano, miel. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Hongos y trufa</h3><span class="leader"></span><span class="price">$17.600</span></div>
+            <p>Hongos de estación, fontina, aceite de trufa. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Panceta ahumada y cebolla caramelizada</h3><span class="leader"></span><span class="price">$16.400</span></div>
+            <p>Panceta ahumada de la casa, cebolla caramelizada, provolone.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Vegetariana de estación</h3><span class="leader"></span><span class="price">$15.200</span></div>
+            <p>Vegetales grillados de estación, mozzarella, pesto. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-postres">
+        <h3 class="carte-category-title">Postres</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Chocolate 70% y aceite de oliva</h3><span class="leader"></span><span class="price">$9.800</span></div>
+            <p>Bizcocho de chocolate amargo, helado de aceite de oliva. <span class="menu-badge badge-chef">Sugerido por el chef</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Volcán de chocolate</h3><span class="leader"></span><span class="price">$9.400</span></div>
+            <p>Centro fundente, helado de vainilla de Madagascar. <span class="menu-badge badge-chef">Sugerido por el chef</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Tarta de manzana caramelizada</h3><span class="leader"></span><span class="price">$8.900</span></div>
+            <p>Hojaldre crocante, manzanas asadas al fuego, helado de canela.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Crema catalana quemada</h3><span class="leader"></span><span class="price">$8.500</span></div>
+            <p>Crema a la vainilla de Madagascar, caramelo tostado a soplete. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Cheesecake de maracuyá</h3><span class="leader"></span><span class="price">$8.600</span></div>
+            <p>Base de galleta, coulis de maracuyá. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Helado artesanal de estación</h3><span class="leader"></span><span class="price">$6.900</span></div>
+            <p>Tres bochas, sabores rotativos según fruta de temporada. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Flan casero</h3><span class="leader"></span><span class="price">$7.800</span></div>
+            <p>Dulce de leche de estancia, crema batida. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Brie a la parrilla</h3><span class="leader"></span><span class="price">$9.200</span></div>
+            <p>Miel de trigo sarraceno y nueces tostadas. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Ensalada de frutas de estación</h3><span class="leader"></span><span class="price">$6.200</span></div>
+            <p>Frutas de estación, almíbar de cítricos. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-cafeteria">
+        <h3 class="carte-category-title">Cafetería</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Espresso</h3><span class="leader"></span><span class="price">$2.600</span></div>
+            <p>Blend de especialidad, tueste propio.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Cortado</h3><span class="leader"></span><span class="price">$2.800</span></div>
+            <p>Espresso con un toque de leche.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Capuccino</h3><span class="leader"></span><span class="price">$3.400</span></div>
+            <p>Espuma de leche vaporizada, cacao amargo.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Té e infusiones de hebras</h3><span class="leader"></span><span class="price">$2.900</span></div>
+            <p>Selección de tés e infusiones de estación.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Mate de yerba orgánica</h3><span class="leader"></span><span class="price">$3.200</span></div>
+            <p>Para compartir, agua a temperatura justa.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Submarino de chocolate artesanal</h3><span class="leader"></span><span class="price">$3.600</span></div>
+            <p>Chocolate de la casa, leche caliente. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-sinalcohol">
+        <h3 class="carte-category-title">Bebidas sin alcohol</h3>
+        <div class="menu-items-grid">
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Gaseosas línea Coca-Cola</h3><span class="leader"></span><span class="price">$3.400</span></div>
+            <p>Coca-Cola, Coca-Cola Zero, Sprite o Fanta. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Agua mineral sin gas</h3><span class="leader"></span><span class="price">$2.800</span></div>
+            <p>Botella 500ml. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Agua mineral con gas</h3><span class="leader"></span><span class="price">$2.800</span></div>
+            <p>Botella 500ml. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Jugo de naranja exprimido</h3><span class="leader"></span><span class="price">$3.800</span></div>
+            <p>Naranjas de estación, exprimidas al momento. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Soda de pomelo artesanal</h3><span class="leader"></span><span class="price">$3.500</span></div>
+            <p>Pomelo rosado, un toque de romero. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Licuado de frutas de estación</h3><span class="leader"></span><span class="price">$4.200</span></div>
+            <p>Con agua o leche, a elección. <span class="menu-badge badge-veg">Vegetariano</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Tónica artesanal con botánicos</h3><span class="leader"></span><span class="price">$3.200</span></div>
+            <p>Infusión propia de enebro, cáscara de cítricos y jengibre. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Limonada de jengibre y hierbas</h3><span class="leader"></span><span class="price">$3.600</span></div>
+            <p>Jengibre fresco, hierbas de estación, limón. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-cocteles">
+        <h3 class="carte-category-title">Cócteles y mocktails</h3>
+        <div class="menu-items-grid">
+          <h4 class="menu-subhead">De autor</h4>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Cóctel Lumen</h3><span class="leader"></span><span class="price">$6.800</span></div>
+            <p>Gin infusionado en romero, cítricos, espuma de pomelo, humo de quebracho. <span class="menu-badge badge-chef">Sugerido por el chef</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Negroni de temporada</h3><span class="leader"></span><span class="price">$7.100</span></div>
+            <p>Gin, vermut rosso, bitter, cáscara de cítrico ahumada.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Sour de maracuyá y romero</h3><span class="leader"></span><span class="price">$6.900</span></div>
+            <p>Pisco, maracuyá, clara pasteurizada, romero quemado.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Old Fashioned ahumado</h3><span class="leader"></span><span class="price">$7.400</span></div>
+            <p>Bourbon, bitter de naranja, humo de nuez.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Espresso Martini LUMEN</h3><span class="leader"></span><span class="price">$7.200</span></div>
+            <p>Vodka, café de especialidad, licor de cacao.</p>
+          </div>
+
+          <h4 class="menu-subhead">Clásicos</h4>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Gin tonic premium</h3><span class="leader"></span><span class="price">$6.600</span></div>
+            <p>Gin de autor, tónica artesanal, botánicos frescos.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Aperol Spritz</h3><span class="leader"></span><span class="price">$6.400</span></div>
+            <p>Aperol, espumante, soda, naranja.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Martini seco</h3><span class="leader"></span><span class="price">$6.900</span></div>
+            <p>Gin o vodka, vermut extra dry, aceituna u oliva.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Caipirinha</h3><span class="leader"></span><span class="price">$6.200</span></div>
+            <p>Cachaça, lima, azúcar. <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+
+          <h4 class="menu-subhead">Cervezas</h4>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Rubia artesanal (pinta)</h3><span class="leader"></span><span class="price">$4.800</span></div>
+            <p>Elaboración local, estilo lager.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>IPA artesanal (pinta)</h3><span class="leader"></span><span class="price">$5.200</span></div>
+            <p>Lupulado intenso, notas cítricas.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Cerveza sin alcohol</h3><span class="leader"></span><span class="price">$4.200</span></div>
+            <p>Estilo rubia, botella 330ml.</p>
+          </div>
+
+          <h4 class="menu-subhead">Mocktails</h4>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Sour sin alcohol de maracuyá</h3><span class="leader"></span><span class="price">$5.200</span></div>
+            <p>Maracuyá, clara pasteurizada, limón. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Mojito virgen</h3><span class="leader"></span><span class="price">$4.800</span></div>
+            <p>Menta fresca, lima, soda. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Spritz sin alcohol</h3><span class="leader"></span><span class="price">$5.000</span></div>
+            <p>Pomelo, soda, hierbas frescas. <span class="menu-badge badge-veg">Vegetariano</span> <span class="menu-badge badge-tacc">Sin TACC</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="carte-category" id="cat-vinos">
+        <h3 class="carte-category-title">Vinos</h3>
+        <p class="carte-category-note">Todos disponibles también por copa. Consultá con tu mesa por la selección del día.</p>
+        <div class="menu-items-grid">
+          <h4 class="menu-subhead">Blancos</h4>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Chardonnay</h3><span class="leader"></span><span class="price">$29.800</span></div>
+            <p>Río Negro, Patagonia, sin sulfitos añadidos.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Sauvignon Blanc</h3><span class="leader"></span><span class="price">$28.500</span></div>
+            <p>San Rafael, Mendoza.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Torrontés</h3><span class="leader"></span><span class="price">$27.200</span></div>
+            <p>Cafayate, Salta.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Semillón</h3><span class="leader"></span><span class="price">$28.900</span></div>
+            <p>Valle de Uco, Mendoza.</p>
+          </div>
+
+          <h4 class="menu-subhead">Tintos</h4>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Malbec reserva</h3><span class="leader"></span><span class="price">$32.000</span></div>
+            <p>Valle de Uco, Mendoza, cosecha 2021.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Cabernet Franc</h3><span class="leader"></span><span class="price">$34.500</span></div>
+            <p>Gualtallary, Mendoza.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Cabernet Sauvignon</h3><span class="leader"></span><span class="price">$31.200</span></div>
+            <p>Valle de Uco, Mendoza, cosecha 2020.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Pinot Noir patagónico</h3><span class="leader"></span><span class="price">$33.800</span></div>
+            <p>San Patricio del Chañar, Neuquén.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Blend tinto de autor LUMEN</h3><span class="leader"></span><span class="price">$38.500</span></div>
+            <p>Etiqueta exclusiva de la casa, edición limitada. <span class="menu-badge badge-chef">Sugerido por el chef</span></p>
+          </div>
+
+          <h4 class="menu-subhead">Espumantes</h4>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Extra Brut</h3><span class="leader"></span><span class="price">$36.000</span></div>
+            <p>Método tradicional, Valle de Uco.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Brut Nature</h3><span class="leader"></span><span class="price">$37.500</span></div>
+            <p>Método tradicional, sin dosaje.</p>
+          </div>
+          <div class="menu-item reveal">
+            <div class="menu-item-head"><h3>Rosé espumante</h3><span class="leader"></span><span class="price">$34.900</span></div>
+            <p>Pinot Noir de Patagonia, método charmat.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <p class="menu-legal reveal">Precios en pesos argentinos, impuestos incluidos. Consultá por opciones sin gluten o vegetarianas adicionales al reservar.</p>
+</section>
+
+<!-- ============ PLATOS DESTACADOS ============ -->
+<section class="destacados" id="destacados">
+  <div class="section-label reveal"><span class="idx">—</span> Platos destacados</div>
+  <h2 class="editorial-h reveal">Lo que define<br>nuestra mesa</h2>
+
+  <div class="dish-mosaic">
+    <article class="dish-card reveal size-lg">
+      <div class="dish-media reveal img-reveal">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1755811248279-1ab13b7d4384?auto=format&fit=crop&w=1400&q=65" alt="Bife de chorizo al rescoldo" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="dish-info">
+        <span class="dish-tag">Principal</span>
+        <h3>Bife de chorizo al rescoldo</h3>
+        <p>21 días de maduración, cocido bajo cenizas.</p>
+      </div>
+    </article>
+
+    <article class="dish-card reveal size-sm">
+      <div class="dish-media reveal img-reveal">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1577906096429-f73c2c312435?auto=format&fit=crop&w=1000&q=65" alt="Vieiras a la brasa" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="dish-info">
+        <span class="dish-tag">Entrada</span>
+        <h3>Vieiras a la brasa</h3>
+        <p>Puré de coliflor ahumado, limón amargo.</p>
+      </div>
+    </article>
+
+    <article class="dish-card reveal size-sm">
+      <div class="dish-media reveal img-reveal">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1633983054728-04a4401342d1?auto=format&fit=crop&w=1000&q=65" alt="Chocolate 70% y aceite de oliva" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="dish-info">
+        <span class="dish-tag">Postre</span>
+        <h3>Chocolate 70%</h3>
+        <p>Helado de aceite de oliva, flor de sal.</p>
+      </div>
+    </article>
+
+    <article class="dish-card reveal size-md">
+      <div class="dish-media reveal img-reveal">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1763867641077-d672d26f2ccb?auto=format&fit=crop&w=1200&q=65" alt="Cordero a las brasas" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="dish-info">
+        <span class="dish-tag">Principal</span>
+        <h3>Cordero a las brasas</h3>
+        <p>Cocción lenta de 12 horas, chimichurri fresco.</p>
+      </div>
+    </article>
+
+    <article class="dish-card reveal size-md">
+      <div class="dish-media reveal img-reveal">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1761138785588-7a3c2dc1e883?auto=format&fit=crop&w=1200&q=65" alt="Cóctel Lumen" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="dish-info">
+        <span class="dish-tag">Bebida</span>
+        <h3>Cóctel Lumen</h3>
+        <p>Gin, romero, pomelo, humo de quebracho.</p>
+      </div>
+    </article>
+
+    <article class="dish-card reveal size-sm">
+      <div class="dish-media reveal img-reveal">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1529521001454-2cf987c34008?auto=format&fit=crop&w=1000&q=65" alt="Copa de Malbec reserva" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="dish-info">
+        <span class="dish-tag">Vino</span>
+        <h3>Malbec reserva</h3>
+        <p>Valle de Uco, cosecha 2021.</p>
+      </div>
+    </article>
+
+    <article class="dish-card reveal size-md">
+      <div class="dish-media reveal img-reveal">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1200&q=65" alt="Mero a la parrilla" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="dish-info">
+        <span class="dish-tag">Principal</span>
+        <h3>Mero a la parrilla</h3>
+        <p>Espuma de apio, vegetales de raíz glaseados.</p>
+      </div>
+    </article>
+
+    <article class="dish-card reveal size-sm">
+      <div class="dish-media reveal img-reveal">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1734356959885-54fe2e99c1cd?auto=format&fit=crop&w=1000&q=65" alt="Sorrentinos de ricota ahumada" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="dish-info">
+        <span class="dish-tag">Principal</span>
+        <h3>Sorrentinos de ricota</h3>
+        <p>Pasta fresca rellena, manteca de salvia.</p>
+      </div>
+    </article>
+
+    <article class="dish-card reveal size-sm">
+      <div class="dish-media reveal img-reveal">
+        <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1700760933443-84ef4f5feac4?auto=format&fit=crop&w=1000&q=65" alt="Tabla de quesos regionales" onerror="this.parentElement.classList.add('img-fallback')">
+      </div>
+      <div class="dish-info">
+        <span class="dish-tag">Entrada</span>
+        <h3>Tabla de quesos</h3>
+        <p>Selección de productores de Tandil y Colonia.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ EL CHEF ============ -->
+<section class="chef" id="chef">
+  <div class="chef-media reveal img-reveal">
+    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1761095596765-c8abe01d3aea?auto=format&fit=crop&w=1400&q=65"
+         alt="Chef Elián Duarte emplatando en la cocina de LUMEN"
+         onerror="this.parentElement.classList.add('img-fallback')" />
+    <span class="chef-frame-label">Elián Duarte</span>
+  </div>
+  <div class="chef-content">
+    <div class="section-label reveal"><span class="idx">04</span> El Chef</div>
+    <h2 class="editorial-h reveal">"El fuego no<br>perdona errores.<br><em>Por eso enseña.</em>"</h2>
+    <p class="reveal">Elián Duarte se formó en cocinas de Buenos Aires, Lyon y San Sebastián antes de volver a Argentina con una idea fija: que la parrilla criolla podía dialogar con la técnica clásica francesa sin perder crudeza ni honestidad. Pasó cuatro años como sous chef en un dos estrellas Michelin antes de abrir LUMEN junto a Renata Coll, en 2016.</p>
+    <p class="reveal">Hoy dirige un equipo de veintidós cocineros y sigue parado frente a las brasas casi todas las noches. Cree que un plato de autor no se mide por su complejidad, sino por cuánto respeta el ingrediente que lo originó.</p>
+    <div class="chef-stats reveal">
+      <div><strong>14</strong><span>años de trayectoria</span></div>
+      <div><strong>3</strong><span>países de formación</span></div>
+      <div><strong>22</strong><span>cocineros en su equipo</span></div>
+    </div>
+    <div class="chef-team reveal">
+      <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1726992117805-6b3c5a8ebd3f?auto=format&fit=crop&w=900&q=65" alt="Equipo de cocina de LUMEN trabajando en brigada" onerror="this.parentElement.classList.add('img-fallback')">
+      <p><strong>La brigada.</strong> Veintidós cocineros, la mitad formados en la propia cocina de LUMEN desde ayudantes. Elián cree que un equipo que no rota es la verdadera receta secreta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EVENTOS PRIVADOS ============ -->
+<section class="eventos" id="eventos">
+  <div class="eventos-media reveal img-reveal">
+    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1736238952214-88853aa68b2b?auto=format&fit=crop&w=2000&q=65" alt="Mesa larga preparada para un evento privado en LUMEN" onerror="this.parentElement.classList.add('img-fallback')">
+    <div class="eventos-scrim"></div>
+  </div>
+  <div class="eventos-content">
+    <div class="section-label reveal"><span class="idx">05</span> Eventos privados</div>
+    <h2 class="editorial-h reveal">Tu mesa,<br>a tu manera.</h2>
+    <p class="reveal">Diseñamos cada evento como un menú más: a medida, sin fórmulas repetidas. Desde una cena íntima hasta el restaurante entero para tu celebración.</p>
+    <div class="eventos-packages reveal">
+      <div class="package">
+        <span class="package-num">Hasta 12</span>
+        <h3>Sala Reservada</h3>
+        <p>El privado junto a la cava, con menú y maridaje a medida.</p>
+      </div>
+      <div class="package">
+        <span class="package-num">Hasta 40</span>
+        <h3>La Mesa Larga</h3>
+        <p>Formato comunal frente a la parrilla, ideal para empresas.</p>
+      </div>
+      <div class="package">
+        <span class="package-num">Hasta 90</span>
+        <h3>LUMEN Completo</h3>
+        <p>El restaurante entero, con barra y sommelier dedicados.</p>
+      </div>
+    </div>
+    <a href="#reservas" class="btn btn-ghost">Consultar por un evento</a>
+  </div>
+</section>
+
+<!-- ============ GALERIA ============ -->
+<section class="galeria" id="galeria">
+  <div class="section-label reveal"><span class="idx">06</span> Galería</div>
+  <h2 class="editorial-h reveal">Momentos<br>de LUMEN</h2>
+
+  <div class="gallery-grid">
+    <div class="gallery-item reveal img-reveal g-1"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1761416376088-d6456fcd76fd?auto=format&fit=crop&w=1200&q=65" alt="Chef emplatando en cocina con poca luz" onerror="this.parentElement.classList.add('img-fallback')"></div>
+    <div class="gallery-item reveal img-reveal g-2"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1774668748614-f188f5b61535?auto=format&fit=crop&w=1000&q=65" alt="Fuente de madera con carnes a la brasa" onerror="this.parentElement.classList.add('img-fallback')"></div>
+    <div class="gallery-item reveal img-reveal g-3"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1770902971693-8d638e97a496?auto=format&fit=crop&w=1000&q=65" alt="Mesa dispuesta con copas y carta" onerror="this.parentElement.classList.add('img-fallback')"></div>
+    <div class="gallery-item reveal img-reveal g-4"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1632987794996-183d64e58f16?auto=format&fit=crop&w=1200&q=65" alt="Bartender preparando un cóctel en la barra" onerror="this.parentElement.classList.add('img-fallback')"></div>
+    <div class="gallery-item reveal img-reveal g-5"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1758796626145-1eedbcbf74d7?auto=format&fit=crop&w=1200&q=65" alt="Detalle de mesa formal con cubiertos y copas" onerror="this.parentElement.classList.add('img-fallback')"></div>
+    <div class="gallery-item reveal img-reveal g-6"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1782686197477-747804267b32?auto=format&fit=crop&w=1000&q=65" alt="Copa de vino sobre mesa con luz cálida" onerror="this.parentElement.classList.add('img-fallback')"></div>
+    <div class="gallery-item reveal img-reveal g-7"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1750943082452-c714763f73b2?auto=format&fit=crop&w=1200&q=65" alt="Chef presentando un plato terminado" onerror="this.parentElement.classList.add('img-fallback')"></div>
+    <div class="gallery-item reveal img-reveal g-8"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1565895405127-481853366cf8?auto=format&fit=crop&w=1000&q=65" alt="Sommelier sirviendo una copa de vino" onerror="this.parentElement.classList.add('img-fallback')"></div>
+    <div class="gallery-item reveal img-reveal g-9"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1559310391-aff67203586c?auto=format&fit=crop&w=1000&q=65" alt="Café de sobremesa servido en la mesa" onerror="this.parentElement.classList.add('img-fallback')"></div>
+    <div class="gallery-item reveal img-reveal g-10"><img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1759866614095-d867221143f7?auto=format&fit=crop&w=1200&q=65" alt="Terraza exterior de LUMEN al atardecer" onerror="this.parentElement.classList.add('img-fallback')"></div>
+  </div>
+</section>
+
+<!-- ============ EL RESTAURANTE ============ -->
+<section class="restaurante" id="restaurante">
+  <div class="restaurante-media reveal img-reveal">
+    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1760662503661-5f3781cd2a87?auto=format&fit=crop&w=1600&q=65" alt="Sala de LUMEN con iluminación ambiental" onerror="this.parentElement.classList.add('img-fallback')">
+  </div>
+  <div class="restaurante-media reveal img-reveal small">
+    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1760385737098-0b555a75b2ba?auto=format&fit=crop&w=1000&q=65" alt="Detalle arquitectónico de puertas doradas de la entrada" onerror="this.parentElement.classList.add('img-fallback')">
+  </div>
+  <div class="restaurante-content reveal">
+    <div class="section-label"><span class="idx">—</span> El Restaurante</div>
+    <h2 class="editorial-h">Un depósito<br>de 1911,<br><em>vuelto sala.</em></h2>
+    <p>Cuarenta y dos cubiertos en la sala principal, bajo el lucernario original. Una barra de mármol travertino para ocho comensales, pensada para quienes cenan solos o llegan sin reserva. Y una parrilla de leña a la vista, el verdadero corazón de la cocina.</p>
+    <p>Cada detalle — de las sillas de cuero envejecido a la vajilla de cerámica hecha a mano por un taller de San Telmo — fue elegido para sostener una misma atmósfera: cálida, íntima, sin artificio.</p>
+  </div>
+  <div class="restaurante-media wide">
+    <div class="reveal img-reveal wide-frame">
+      <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1744776411255-3c427c203685?auto=format&fit=crop&w=1800&q=65" alt="Patio interno de LUMEN con enredaderas y lucernario" onerror="this.parentElement.classList.add('img-fallback')">
+    </div>
+    <span class="media-caption">El patio interno, bajo el lucernario original</span>
+  </div>
+</section>
+
+<!-- ============ PRENSA Y RECONOCIMIENTOS ============ -->
+<section class="prensa" id="prensa">
+  <div class="section-label reveal center"><span class="idx">—</span> Prensa y reconocimientos</div>
+  <h2 class="editorial-h center reveal">Lo que dicen<br>de nosotros</h2>
+
+  <div class="press-quotes">
+    <blockquote class="press-quote reveal">
+      <p>"Uno de los diez restaurantes que hay que probar en Buenos Aires este año. La parrilla de LUMEN no se parece a ninguna otra."</p>
+      <span>— Revista Sibarita</span>
+    </blockquote>
+    <blockquote class="press-quote reveal">
+      <p>"Elián Duarte demuestra que el fuego también puede ser preciso. Una cocina honesta, sin trucos ni atajos."</p>
+      <span>— Bocado Crítico</span>
+    </blockquote>
+    <blockquote class="press-quote reveal">
+      <p>"La carta de vinos más pensada de Palermo, curada por alguien que realmente conoce a sus productores."</p>
+      <span>— Diario Gourmet BA</span>
+    </blockquote>
+  </div>
+
+  <div class="awards-strip reveal">
+    <span>Top 50 Restaurantes de Sudamérica — 2024</span>
+    <span>Mejor Carta de Vinos — Guía Gastronómica Argentina 2023</span>
+    <span>Chef Revelación — Círculo de Cronistas Gastronómicos 2019</span>
+  </div>
+</section>
+
+<!-- ============ RESERVAS ============ -->
+<section class="reservas" id="reservas">
+  <div class="reservas-inner">
+    <div class="reservas-copy reveal">
+      <div class="section-label"><span class="idx">—</span> Reservas</div>
+      <h2 class="editorial-h">Reservá tu<br>mesa en LUMEN</h2>
+      <p>Recomendamos reservar con al menos una semana de anticipación, especialmente para grupos de más de cuatro personas. Para eventos privados o la mesa del chef junto a la parrilla, escribinos directamente.</p>
+      <div class="reservas-note">
+        <span>Mesa del Chef</span>
+        <p>Seis cubiertos frente al fuego, menú degustación de nueve pasos maridado. Disponible de jueves a sábado.</p>
+      </div>
+    </div>
+
+    <form class="reservas-form reveal" id="reservaForm" novalidate>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="r-fecha">Fecha</label>
+          <input type="date" id="r-fecha" name="fecha" required>
+        </div>
+        <div class="form-field">
+          <label for="r-hora">Horario</label>
+          <select id="r-hora" name="hora" required>
+            <option value="" disabled selected>Elegir horario</option>
+            <option>19:30</option>
+            <option>20:00</option>
+            <option>20:30</option>
+            <option>21:00</option>
+            <option>21:30</option>
+            <option>22:00</option>
+            <option>22:30</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="r-personas">Personas</label>
+          <select id="r-personas" name="personas" required>
+            <option value="" disabled selected>Cantidad</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option><option>7+</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="r-nombre">Nombre completo</label>
+          <input type="text" id="r-nombre" name="nombre" placeholder="Tu nombre" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="r-email">Email</label>
+          <input type="email" id="r-email" name="email" placeholder="vos@email.com" required>
+        </div>
+        <div class="form-field">
+          <label for="r-telefono">Teléfono</label>
+          <input type="tel" id="r-telefono" name="telefono" placeholder="+54 11 ...." required>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="r-notas">Pedidos especiales (opcional)</label>
+        <textarea id="r-notas" name="notas" rows="3" placeholder="Alergias, ocasión especial, mesa del chef..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-solid btn-block">Confirmar reserva</button>
+      <p class="form-success" id="formSuccess" role="status">Gracias — tu solicitud fue enviada. Te confirmamos por email en las próximas horas.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ PREGUNTAS FRECUENTES ============ -->
+<section class="faq" id="faq">
+  <div class="section-label reveal center"><span class="idx">—</span> Preguntas frecuentes</div>
+  <h2 class="editorial-h center reveal">Antes de venir</h2>
+
+  <div class="faq-list">
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>¿Hay código de vestimenta?</span><span class="faq-icon"></span>
+      </button>
+      <div class="faq-answer"><p>Recomendamos vestimenta casual elegante. No aceptamos musculosas, ojotas ni shorts deportivos.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>¿Tienen opciones vegetarianas o sin TACC?</span><span class="faq-icon"></span>
+      </button>
+      <div class="faq-answer"><p>Sí. Avisanos al reservar o en el campo de pedidos especiales y el chef prepara una propuesta alternativa para cada paso del menú.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>¿Aceptan niños?</span><span class="faq-icon"></span>
+      </button>
+      <div class="faq-answer"><p>Sí, aunque recomendamos consultar antes en noches de menú degustación en la Mesa del Chef, donde el formato es de pasos largos.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>¿Hay estacionamiento?</span><span class="faq-icon"></span>
+      </button>
+      <div class="faq-answer"><p>Contamos con valet parking de miércoles a sábado desde las 20:00. También hay estacionamiento medido en la cuadra.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>¿Puedo modificar o cancelar mi reserva?</span><span class="faq-icon"></span>
+      </button>
+      <div class="faq-answer"><p>Sí, hasta 24 horas antes de la reserva, sin cargo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ UBICACION / CONTACTO ============ -->
+<section class="ubicacion" id="ubicacion">
+  <div class="ubicacion-media reveal img-reveal">
+    <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1756706815775-0a66d4301a20?auto=format&fit=crop&w=1400&q=65" alt="Entrada de LUMEN iluminada durante la noche" onerror="this.parentElement.classList.add('img-fallback')">
+  </div>
+  <div class="ubicacion-content reveal">
+    <div class="section-label"><span class="idx">07</span> Visitanos</div>
+    <h2 class="editorial-h">Encontranos<br>en Palermo Soho</h2>
+    <p class="ubicacion-text">En el corazón de Palermo Soho, a metros de sus plazas y galerías de arte. Escribinos por Instagram o reservá tu mesa directamente desde el sitio.</p>
+    <div class="ubicacion-details">
+      <div class="ubi-block">
+        <h3>Horarios</h3>
+        <p>Martes a sábado — 19:30 a 00:30<br>Domingo — 12:30 a 15:30 (brunch)<br>Lunes — cerrado</p>
+      </div>
+    </div>
+    <a href="#reservas" class="btn btn-text">Reservar una mesa <span class="arrow">↗</span></a>
+  </div>
+</section>
+
+<!-- ============ CLUB LUMEN (NEWSLETTER) ============ -->
+<section class="club" id="club">
+  <div class="club-inner reveal">
+    <div class="section-label center"><span class="idx">—</span> Club LUMEN</div>
+    <h2 class="editorial-h center">Sumate al<br>Club LUMEN</h2>
+    <p>Recibí primero los cambios de carta, las cenas a puertas cerradas y los lanzamientos de cosecha de la bodega. Sin spam — un email cada dos o tres semanas.</p>
+    <form class="club-form" id="clubForm" novalidate>
+      <input type="email" id="club-email" name="email" placeholder="tu@email.com" required aria-label="Tu email">
+      <button type="submit" class="btn btn-solid">Unirme</button>
+    </form>
+    <p class="form-success" id="clubSuccess" role="status">Listo — ya sos parte del Club LUMEN.</p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <a href="#hero" class="footer-logo">LUMEN</a>
+    <p class="footer-tag">Cocina de autor a fuego vivo — Palermo Soho, Buenos Aires desde 2016.</p>
+  </div>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <a href="#historia">Historia</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#bodega">La Bodega</a>
+      <a href="#menu">Menú</a>
+      <a href="#chef">El Chef</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#galeria">Galería</a>
+      <a href="#prensa">Prensa</a>
+    </div>
+    <div class="footer-col">
+      <h4>Horarios</h4>
+      <p>Martes a sábado<br>19:30 — 00:30</p>
+      <p>Domingo<br>12:30 — 15:30</p>
+    </div>
+    <div class="footer-col footer-cta">
+      <h4>¿Vamos a comer?</h4>
+      <a href="#reservas" class="btn btn-ghost">Reservar mesa</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 LUMEN. Todos los derechos reservados.</span>
+    <span>Palermo Soho, Buenos Aires</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
